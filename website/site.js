@@ -32,3 +32,6 @@ const buttons = setups.map(([name, about]) => {
   return b;
 });
 buttons[0].click();
+
+const giveaway = document.getElementById('giveaway');
+if (Date.now() > Date.parse(giveaway.dataset.until)) document.querySelectorAll('#giveaway, #nav a[href="#giveaway"]').forEach(x => x.remove());

@@ -97,7 +97,7 @@ footer .wrap{padding-block:clamp(48px,7vw,80px) 48px}
 .end{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
 .links{display:flex;flex-wrap:wrap;gap:0 24px;margin:32px 0 16px}.links a{padding:10px 0;text-underline-offset:4px}
 
-@media(max-width:1080px){
+@media(max-width:1180px){
   .js .menu{display:block}
   #nav{flex-wrap:wrap}
   .bar{flex-wrap:wrap}
@@ -128,3 +128,5 @@ footer .wrap{padding-block:clamp(48px,7vw,80px) 48px}
   .shorts .short{flex:0 0 44%;scroll-snap-align:start}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+@media(max-width:380px){.logo{font-size:18px;gap:8px}.logo svg{width:38px}.join,.menu{padding:0 12px}}
