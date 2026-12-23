@@ -81,7 +81,7 @@ small{font-size:15px;color:var(--dim)}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px 72px}
 dl{border-bottom:1px solid var(--rule);margin-bottom:20px}
 dl div{display:flex;justify-content:space-between;gap:24px;padding:14px 0;border-top:1px solid var(--rule)}
-dd{font-weight:600;text-align:right}
+dd{font-weight:600;text-align:right;white-space:nowrap}
 
 #insiders{background:var(--green);color:var(--on-green)}
 #insiders .lead{color:inherit;margin:14px 0 24px}
